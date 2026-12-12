@@ -1,0 +1,16 @@
+# Raw dataset (large, and licensed by Olist; download from Kaggle instead)
+Data/
+data/
+*.csv
+
+# Personal notes / assistant instructions
+CLAUDE.md
+.claude/
+
+# Power BI temp files
+*.pbix.bak
+~$*
+
+# OS junk
+Thumbs.db
+desktop.ini

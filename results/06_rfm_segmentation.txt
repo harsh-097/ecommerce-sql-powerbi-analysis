@@ -1,0 +1,27 @@
+DROP VIEW
+CREATE VIEW
+        segment         | customers | pct_of_customers |  revenue   | pct_of_revenue | avg_recency_days | avg_orders | avg_spend 
+------------------------+-----------+------------------+------------+----------------+------------------+------------+-----------
+ Promising big spenders |     14395 |            15.42 | 4349867.80 |          28.20 |              141 |       1.00 |    302.18
+ At risk (high value)   |     13765 |            14.74 | 4235310.19 |          27.46 |              443 |       1.00 |    307.69
+ Need attention         |     18061 |            19.35 | 2744409.71 |          17.79 |              269 |       1.00 |    151.95
+ Lost / hibernating     |     22589 |            24.20 | 1642364.01 |          10.65 |              445 |       1.00 |     72.71
+ New customers          |     21746 |            23.29 | 1586152.85 |          10.28 |              139 |       1.00 |     72.94
+ Loyal customers        |      1600 |             1.71 |  476656.69 |           3.09 |              369 |       2.08 |    297.91
+ Champions              |      1201 |             1.29 |  387700.52 |           2.51 |              138 |       2.15 |    322.81
+(7 rows)
+
+ rank |        customer_unique_id        | customer_state | frequency | monetary | recency_days |        segment         
+------+----------------------------------+----------------+-----------+----------+--------------+------------------------
+    1 | 0a0a92112bd4c708ca5fde585afaa872 | RJ             |         1 | 13664.08 |          384 | At risk (high value)
+    2 | da122df9eeddfedc1dc1f5349a1a690c | RJ             |         2 |  7571.63 |          565 | Loyal customers
+    3 | 763c8b1c9c68a0229c42c9fc6f662b93 | ES             |         1 |  7274.88 |           95 | Promising big spenders
+    4 | dc4802a71eae9be1dd28f5d788ceb526 | MS             |         1 |  6929.31 |          613 | At risk (high value)
+    5 | 459bef486812aa25204be022145caa62 | ES             |         1 |  6922.21 |           85 | Promising big spenders
+    6 | ff4159b92c40ebe40454e3e6a7c35ed6 | SP             |         1 |  6726.66 |          512 | At risk (high value)
+    7 | 4007669dec559734d6f53e029e360987 | MG             |         1 |  6081.54 |          328 | At risk (high value)
+    8 | eebb5dda148d3893cdaf5b5ca3040ccb | SP             |         1 |  4764.34 |          548 | At risk (high value)
+    9 | 48e1ac109decbb87765a3eade6854098 | PB             |         1 |  4681.78 |          118 | Promising big spenders
+   10 | c8460e4251689ba205045f3ea17884a1 | RS             |         4 |  4655.91 |           71 | Champions
+(10 rows)
+

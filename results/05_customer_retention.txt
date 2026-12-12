@@ -1,0 +1,27 @@
+ orders_per_customer | customers | pct_of_customers 
+---------------------+-----------+------------------
+ 1                   |     90557 |            97.00
+ 2                   |      2573 |             2.76
+ 3+                  |       228 |             0.24
+(3 rows)
+
+ customer_type | customers |   revenue   | pct_of_revenue | revenue_per_customer 
+---------------+-----------+-------------+----------------+----------------------
+ One-time      |     90556 | 14558104.56 |          94.40 |               160.76
+ Repeat        |      2801 |   864357.21 |           5.60 |               308.59
+(2 rows)
+
+ customers_who_returned | avg_days_to_return | median_days_to_return | pct_same_day 
+------------------------+--------------------+-----------------------+--------------
+                   2801 |               81.2 |                    29 |         29.6
+(1 row)
+
+ first_order_review | customers | pct_came_back 
+--------------------+-----------+---------------
+                  5 |     54799 |          3.12
+                  4 |     18365 |          2.78
+                  3 |      7686 |          3.03
+                  2 |      2834 |          2.79
+                  1 |      9058 |          2.70
+(5 rows)
+
